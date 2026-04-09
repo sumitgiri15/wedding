@@ -1,0 +1,150 @@
+.main {
+  background-image: url(image.jpg);
+  background-position:center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 798px;
+  position: relative;
+
+  .opacity {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    background-color: black;
+    opacity: 0.4;
+  }
+
+  .main2 {
+    padding-top: 136px;
+    text-align: center;
+    line-height: 103px;
+    position: relative;
+
+
+
+      .center {
+        letter-spacing: 3px;
+        font-family: Alice, serif;
+        color: rgb(243, 243, 243);
+      }
+
+      .sally {
+        color: rgb(243, 243, 243);
+        font-size: 110px;
+        font-family: Alice, serif;
+      }
+
+      .savedate {
+        font-family: Muli, sans-serif;
+        font-size: 15px;
+        letter-spacing: 2px;
+        color: rgb(243, 243, 243);
+      }
+
+      .august {
+        font-family: Alice, serif;
+        color: rgb(243, 243, 243);
+        font-size: 40px;
+      }
+
+      .calendarmain {
+
+        .calendar {
+          font-size: 11px;
+          letter-spacing: 1px;
+          text-decoration: none;
+          color: rgb(243, 243, 243);
+          border: 1px solid wheat;
+          padding: 0 20px;
+      line-height: 20px;
+          font-family: Muli, sans-serif;
+
+          &:hover {
+            border: 1px solid white;
+          }
+        }
+      }
+
+    }
+  }
+
+@media(max-width:1178px) {
+  .main {
+    background-position:center center;
+    // background-size: cover;
+
+    // width: 100%;
+    max-width: 1200px;
+    // height: 798px;
+    
+    
+    .sally{
+      font-size: 70px;
+    }
+  }
+ @media(max-width:1024px){
+  .main{
+    height: 140vh;
+    background-position: center;
+  }
+    .main2{
+      padding-top: 0px!important;
+    }
+  }
+  @media(max-width:768px){
+    .main2{
+      line-height: 95px !important;
+      padding-top: 15px !important;
+    }
+    .center{
+      font-size: 14px;
+    }
+    .sally{
+      font-size: 90px!important;
+    }
+    .august{
+      font-size: 30px !important;
+    }
+  }
+  @media(max-width:544px){
+    .main2{
+      padding-top: 50px !important;
+      line-height: 75px !important;
+    }
+    .sally{
+      font-size:48px !important;
+    }
+    .august{
+      font-size: 25px !important;
+    }
+  }
+  @media(max-width:292px){
+    .main{
+      height: 100%;
+    }
+  }
+  @media(max-width:284px){
+    .main2{
+      line-height: 100px !important;
+    }
+    .center{
+      padding: 0 20px;
+      line-height: 20px;
+    }
+    .savedate{
+      padding: 0 80px;
+      line-height: 20px;
+    }
+  }
+  @media(max-width:250px){
+     .calendarmain{
+    .calendar{
+    padding: 16px 53px !important;
+    padding: 0 10px;
+      
+    }
+  }
+  }
+}
